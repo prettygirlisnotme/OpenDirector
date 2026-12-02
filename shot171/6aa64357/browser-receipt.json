@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "originalShots": 3,
+  "draftShots": 4,
+  "cut": 28672,
+  "editedRevision": 3,
+  "completedRevision": 5,
+  "descriptions": [
+    "Sintel looks up.",
+    "Hold the close-up."
+  ],
+  "modelRequests": [
+    [
+      "shot-0001",
+      200
+    ],
+    [
+      "shot-0002",
+      429
+    ],
+    [
+      "shot-0002",
+      200
+    ],
+    [
+      "shot-0003",
+      200
+    ]
+  ],
+  "recording": "shot-breakdown-ready.mp4",
+  "testedCommit": "6aa64357f5e603d0ce4be721b4cd3cef8092fe6c",
+  "baseCommit": "5bebfc02d61f1961e6e376901f22354445f2b159",
+  "fixture": "Five-second Sintel excerpt, local download fixture, local HTTP model fixture"
+}
