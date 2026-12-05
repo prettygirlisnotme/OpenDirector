@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "originalShots": 3,
+  "draftShots": 4,
+  "cut": 28672,
+  "editedRevision": 3,
+  "completedRevision": 5,
+  "descriptions": [
+    "Sintel looks up.",
+    "Hold the close-up."
+  ],
+  "modelRequests": [
+    [
+      "shot-0001",
+      200
+    ],
+    [
+      "shot-0002",
+      429
+    ],
+    [
+      "shot-0002",
+      200
+    ],
+    [
+      "shot-0003",
+      200
+    ]
+  ],
+  "recording": "shot-breakdown-ready.mp4",
+  "base": "322f98c317322c1ac12541093719c890507b51b0",
+  "head": "b5d7f058d3870380246e7d4855fc85930d982091",
+  "browser": "Chromium",
+  "video": "Five-second excerpt from the Blender Foundation's Sintel trailer (CC BY 3.0).",
+  "videoImport": "Canvas and project API using a local download fixture.",
+  "model": "Local fixture responses, including an HTTP 429."
+}
